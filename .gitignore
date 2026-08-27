@@ -1,0 +1,21 @@
+# Сборка и бинарники
+x64/
+x86/
+Debug/
+Release/
+bin/
+obj/
+
+# Служебные файлы Visual Studio
+.vs/
+*.user
+*.aps
+*.log
+*.tlog
+*.idb
+*.pdb
+*.obj
+*.ilk
+*.suo
+*.db
+*.opendb
